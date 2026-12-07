@@ -18,15 +18,15 @@ int ant_id = 0;
 
 class _CreateAntMenuState extends State<CreateAntMenu> {
   // Variables related to ant's properties
-  Cell initialCell = Cell.createDefaultCell(0, 0);
+  Cell initialCell = Cell.createDefaultCell(51, 51);
   int currentDirection = 0;
   bool isClockwise = true;
   bool isDiagonalMovement = false;
   bool isOnlyDiagonalMovement = false;
-  Color colorOfAnt = Colors.black;
+  Color colorOfAnt = Colors.red;
   Color colorForDeadCell = Colors.black;
-  Color colorForLifeCell = Colors.black;
-  Color colorForSpecialCell = Colors.black;
+  Color colorForLifeCell = Colors.greenAccent;
+  Color colorForSpecialCell = Colors.white;
   List<Ant> ants = [];
 
   // Вынесенные списки направлений

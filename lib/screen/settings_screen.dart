@@ -6,8 +6,8 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
-  int rows = 99;
-  int columns = 99;
+  int rows = 11;
+  int columns = 11;
 
   @override
   Widget build(BuildContext context) {

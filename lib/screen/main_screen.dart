@@ -3,7 +3,7 @@ import 'package:langtons_ant_game/models/grid/grid.dart';
 import 'package:langtons_ant_game/screen/grid_screen.dart';
 
 class MainScreen extends StatefulWidget {
-  final Grid grid = Grid(rows: 199, columns: 199);
+  final Grid grid = Grid(rows: 101, columns: 101);
 
   MainScreen();
 
@@ -27,8 +27,7 @@ class _MainScreenState extends State<MainScreen> {
 
     // Стиль для кнопок
     final buttonStyle = ElevatedButton.styleFrom(
-      primary: Colors.deepPurple,
-      onPrimary: Colors.white,
+      foregroundColor: Colors.white, backgroundColor: Colors.deepPurple,
       textStyle: TextStyle(fontSize: 16),
       padding: EdgeInsets.symmetric(vertical: 12, horizontal: 24),
       shape: RoundedRectangleBorder(
@@ -42,10 +41,10 @@ class _MainScreenState extends State<MainScreen> {
         title: Text('Langton\'s Ant Game'),
         backgroundColor: isDarkMode ? Colors.black87 : Colors.white,
         iconTheme: IconThemeData(color: textColor), toolbarTextStyle: TextTheme(
-          headline6: TextStyle(color: textColor, fontSize: 20),
-        ).bodyText2, titleTextStyle: TextTheme(
-          headline6: TextStyle(color: textColor, fontSize: 20),
-        ).headline6,
+          titleLarge: TextStyle(color: textColor, fontSize: 20),
+        ).bodyMedium, titleTextStyle: TextTheme(
+          titleLarge: TextStyle(color: textColor, fontSize: 20),
+        ).titleLarge,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16.0),

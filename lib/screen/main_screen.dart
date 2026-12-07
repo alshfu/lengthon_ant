@@ -27,8 +27,8 @@ class _MainScreenState extends State<MainScreen> {
 
     // Стиль для кнопок
     final buttonStyle = ElevatedButton.styleFrom(
-      primary: Colors.deepPurple,
-      onPrimary: Colors.white,
+      backgroundColor: Colors.deepPurple, // Используйте backgroundColor вместо primary
+      foregroundColor: Colors.white, // Используйте foregroundColor вместо onPrimary
       textStyle: TextStyle(fontSize: 16),
       padding: EdgeInsets.symmetric(vertical: 12, horizontal: 24),
       shape: RoundedRectangleBorder(
@@ -41,11 +41,12 @@ class _MainScreenState extends State<MainScreen> {
       appBar: AppBar(
         title: Text('Langton\'s Ant Game'),
         backgroundColor: isDarkMode ? Colors.black87 : Colors.white,
-        iconTheme: IconThemeData(color: textColor), toolbarTextStyle: TextTheme(
-          headline6: TextStyle(color: textColor, fontSize: 20),
-        ).bodyText2, titleTextStyle: TextTheme(
-          headline6: TextStyle(color: textColor, fontSize: 20),
-        ).headline6,
+        iconTheme: IconThemeData(color: textColor),
+        titleTextStyle: TextStyle(
+          color: textColor,
+          fontSize: 20,
+          fontWeight: FontWeight.bold,
+        ),
       ),
       body: Padding(
         padding: const EdgeInsets.all(16.0),

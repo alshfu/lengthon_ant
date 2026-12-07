@@ -9,6 +9,6 @@ dependencies:
     sdk: flutter
   shared_preferences: ^2.0.5
   flame: ^1.0.0-rc11
-  flutter_colorpicker: ^0.5.0
+  flutter_colorpicker: ^1.1.0
 
 

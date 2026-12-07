@@ -1,3 +1,26 @@
 # Project exclude paths
 /.dart_tool/
 /build/
+
+# --- backup baseline ---
+node_modules/
+build/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.gradle/
+.dart_tool/
+.pio/
+target/
+Pods/
+DerivedData/
+.next/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
